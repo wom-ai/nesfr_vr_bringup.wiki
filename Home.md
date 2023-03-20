@@ -1,5 +1,10 @@
 Welcome to the nesfr_vr_bringup wiki!
 
+
+```
+ros2 launch nesfr_vr_bringup nesfr_vr.launch.py 
+```
+
 ```
 ros2 launch nesfr4_vr_bringup nesfr4_vr.launch.py 
 ```
