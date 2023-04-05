@@ -14,6 +14,9 @@ ros2 launch nesfr7_vr_bringup nesfr7_vr.launch.py
 
 ## Run NESFR7
 ```
+sudo apt-get install -y ros-galactic-joy ros-galactic-nav2-msgs ros-galactic-xacro
+```
+```
 colcon build --symlink-install --packages-select nesfr_teleop nesfr_bridge
 ```
 ```
