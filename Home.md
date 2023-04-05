@@ -1,5 +1,9 @@
 Welcome to the nesfr_vr_bringup wiki!
 
+##
+* https://github.com/wom-ai/nesfr_teleop
+* https://github.com/wom-ai/nesfr_bridge
+##
 
 ```
 ros2 launch nesfr_vr_bringup nesfr_vr.launch.py 
