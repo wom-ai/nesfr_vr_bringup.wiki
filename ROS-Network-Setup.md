@@ -1,5 +1,5 @@
 # FastDDS Setup to use a dedicated network interface 
-* https://github.com/wom-ai/nesfr_vr_bringup/commit/2659d6731ccc64eaa4d9874400b1e496d1c2c266
+[commit-id]
 
 ## FastDDS
 * https://robotics.stackexchange.com/questions/102329/limit-ros-traffic-to-specific-network-interface
