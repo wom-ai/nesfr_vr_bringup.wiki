@@ -1,5 +1,6 @@
 # FastDDS Setup to use a dedicated network interface 
-* commit-id: [[new: add eprosima FastDDS configuration for ROS to use a dedicated network interface #1](https://github.com/wom-ai/nesfr_vr_bringup/commit/1f91985c3d5ca6bd7b0c045ba9c5eaaee715f551)]
+* commit-id
+  * [[new: add eprosima FastDDS configuration for ROS to use a dedicated network interface #1](https://github.com/wom-ai/nesfr_vr_bringup/commit/1f91985c3d5ca6bd7b0c045ba9c5eaaee715f551)]
 
 ## FastDDS
 * https://robotics.stackexchange.com/questions/102329/limit-ros-traffic-to-specific-network-interface
