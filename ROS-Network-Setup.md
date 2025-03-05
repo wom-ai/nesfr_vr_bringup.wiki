@@ -8,7 +8,7 @@
 ```
 export FASTRTPS_DEFAULT_PROFILES_FILE=/work/fastdds.xml
 ```
-* `fastdds.xml`
+* Sample `fastdds.xml`
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
 <profiles xmlns="http://www.eprosima.com/">
